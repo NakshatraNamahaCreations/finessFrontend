@@ -1,0 +1,78 @@
+.about-cleaning-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #23408B;
+  padding: 40px;
+  color: white;
+  border-radius: 10px;
+}
+
+.about-cleaning-left {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+.about-cleaning-left h2 {
+  font-size: 28px;
+  font-weight: bold;
+  margin-bottom: 10px;
+}
+
+.about-cleaning-left h3 {
+  font-size: 24px;
+  margin-bottom: 20px;
+}
+
+.play-button {
+  background-color: #32984D;
+  border: none;
+  border-radius: 50%;
+  padding: 15px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.play-button:hover {
+  background-color: #F6C10E;
+}
+
+.about-cleaning-right {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+}
+
+.stat-card {
+  background-color: #2A3A7D;
+  padding: 20px;
+  border-radius: 10px;
+  text-align: center;
+  width: 200px;
+  margin: 10px;
+}
+
+.stat-icon {
+  font-size: 40px;
+  margin-bottom: 10px;
+}
+
+.stat-card h4 {
+  font-size: 18px;
+  margin-bottom: 5px;
+}
+
+.stat-card span {
+  font-size: 14px;
+  color: #E9D6F1;
+}
+
+.stat-card:hover {
+  background-color: #32984D;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}

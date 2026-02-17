@@ -1,0 +1,474 @@
+@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800;900&display=swap");
+
+:root {
+  --ppTop: #0f3f47;
+  --ppTop2: #072f39;
+  --ppAccent: #299e60;
+
+  --ppBg: #f6f7fb;
+  --ppCard: #ffffff;
+  --ppBorder: rgba(0, 0, 0, 0.08);
+  --ppShadow: 0 14px 34px rgba(16, 24, 40, 0.10);
+
+  --ppText: rgba(0, 0, 0, 0.78);
+  --ppMuted: rgba(0, 0, 0, 0.58);
+}
+
+.ppPage {
+  min-height: 100vh;
+  background: var(--ppBg);
+  font-family: "Poppins", system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif;
+}
+
+/* HERO */
+.ppHero {
+  position: relative;
+  color: #fff;
+  overflow: hidden;
+  background:
+    radial-gradient(1200px 420px at 10% -10%, rgba(41, 158, 96, 0.32), transparent 55%),
+    linear-gradient(90deg, var(--ppTop) 0%, var(--ppTop2) 100%);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.16);
+}
+
+.ppHeroInner {
+  max-width: 1220px;
+  margin: 0 auto;
+  padding: 42px 14px 34px;
+  position: relative;
+  z-index: 2;
+}
+
+.ppGlow {
+  position: absolute;
+  inset: -80px -120px auto auto;
+  width: 420px;
+  height: 420px;
+  background: radial-gradient(circle, rgba(41, 158, 96, 0.55), transparent 60%);
+  filter: blur(18px);
+  opacity: 0.85;
+}
+
+.ppPill {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  padding: 8px 12px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.14);
+  border: 1px solid rgba(255, 255, 255, 0.16);
+  font-weight: 800;
+  font-size: 12px;
+  letter-spacing: 0.2px;
+  margin-bottom: 12px;
+}
+
+.ppHeroTitle {
+  margin: 0;
+  font-size: 34px;
+  font-weight: 900;
+  letter-spacing: -0.2px;
+}
+
+.ppHeroSub {
+  margin: 10px 0 0;
+  max-width: 820px;
+  font-size: 13.5px;
+  color: rgba(255, 255, 255, 0.90);
+  line-height: 1.65;
+  font-weight: 600;
+}
+
+/* quick cards */
+.ppQuick {
+  margin-top: 18px;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 12px;
+}
+
+.ppQuickCard {
+  background: rgba(255, 255, 255, 0.10);
+  border: 1px solid rgba(255, 255, 255, 0.16);
+  border-radius: 16px;
+  padding: 14px 14px;
+  display: flex;
+  gap: 12px;
+  align-items: center;
+}
+
+.ppQuickIcon {
+  width: 40px;
+  height: 40px;
+  border-radius: 14px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background: rgba(41, 158, 96, 0.22);
+  border: 1px solid rgba(41, 158, 96, 0.34);
+  font-size: 18px;
+}
+
+.ppQuickTitle {
+  font-weight: 900;
+  font-size: 13px;
+}
+
+.ppQuickText {
+  font-size: 12px;
+  color: rgba(255, 255, 255, 0.86);
+  margin-top: 2px;
+  font-weight: 600;
+}
+
+/* WRAP */
+.ppWrap {
+  max-width: 1220px;
+  margin: 0 auto;
+  padding: 22px 14px 60px;
+}
+
+.ppLayout {
+  display: grid;
+  grid-template-columns: 1fr 360px;
+  gap: 16px;
+}
+
+/* CARD */
+.ppCard {
+  background: var(--ppCard);
+  border: 1px solid var(--ppBorder);
+  border-radius: 18px;
+  box-shadow: var(--ppShadow);
+  padding: 16px;
+  margin-bottom: 14px;
+}
+
+.ppCardHead {
+  display: flex;
+  gap: 12px;
+  align-items: flex-start;
+  padding-bottom: 12px;
+  border-bottom: 1px solid rgba(0, 0, 0, 0.06);
+  margin-bottom: 12px;
+}
+
+.ppIcon {
+  width: 44px;
+  height: 44px;
+  border-radius: 16px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background: rgba(41, 158, 96, 0.12);
+  border: 1px solid rgba(41, 158, 96, 0.22);
+  color: var(--ppAccent);
+  font-size: 18px;
+  flex: 0 0 auto;
+}
+
+.ppCardTitle {
+  font-weight: 900;
+  font-size: 16px;
+  color: #0b2b4b;
+  padding-top: 6px;
+}
+
+.ppBody { padding-top: 2px; }
+
+.ppText {
+  font-size: 12.9px;
+  line-height: 1.75;
+  color: var(--ppText);
+  font-weight: 600;
+  margin: 0 0 10px;
+}
+
+.ppMuted { color: var(--ppMuted); }
+
+.ppList {
+  margin: 8px 0 0 18px;
+  padding: 0;
+  font-size: 12.9px;
+  line-height: 1.75;
+  color: var(--ppText);
+  font-weight: 600;
+}
+.ppList li { margin-bottom: 6px; }
+
+/* info grid */
+.ppGrid {
+  margin-top: 10px;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+}
+
+.ppInfoCard {
+  display: flex;
+  gap: 12px;
+  align-items: flex-start;
+  padding: 12px;
+  border-radius: 16px;
+  border: 1px solid rgba(41, 158, 96, 0.18);
+  background: rgba(41, 158, 96, 0.06);
+}
+
+.ppInfoIcon {
+  width: 44px;
+  height: 44px;
+  border-radius: 16px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background: rgba(41, 158, 96, 0.12);
+  border: 1px solid rgba(41, 158, 96, 0.22);
+  color: var(--ppAccent);
+  font-size: 18px;
+  flex: 0 0 auto;
+}
+
+.ppInfoTitle {
+  font-weight: 900;
+  font-size: 13px;
+  color: #0b2b4b;
+}
+
+.ppInfoText {
+  margin-top: 4px;
+  font-weight: 600;
+  color: var(--ppMuted);
+  font-size: 12.3px;
+  line-height: 1.6;
+}
+
+/* CONTACT */
+.ppContactGrid {
+  margin-top: 10px;
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 10px;
+}
+
+.ppContactCard {
+  display: grid;
+  grid-template-columns: 44px 1fr auto;
+  gap: 12px;
+  align-items: center;
+  padding: 12px;
+  border-radius: 16px;
+  text-decoration: none;
+  color: inherit;
+  border: 1px solid rgba(41, 158, 96, 0.18);
+  background: rgba(41, 158, 96, 0.06);
+  transition: transform 0.16s ease, filter 0.16s ease;
+}
+.ppContactCard:hover { transform: translateY(-1px); filter: brightness(1.02); }
+
+.ppContactIcon {
+  width: 44px;
+  height: 44px;
+  border-radius: 16px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background: rgba(41, 158, 96, 0.12);
+  border: 1px solid rgba(41, 158, 96, 0.22);
+  color: var(--ppAccent);
+  font-size: 18px;
+}
+
+.ppContactLabel {
+  font-weight: 900;
+  font-size: 12px;
+  color: rgba(0, 0, 0, 0.60);
+}
+
+.ppContactValue {
+  font-weight: 900;
+  font-size: 13px;
+  color: #0b2b4b;
+  margin-top: 2px;
+}
+
+.ppGo { opacity: 0.5; }
+
+/* Brand note */
+.ppBrandNote {
+  margin-top: 12px;
+  display: flex;
+  gap: 12px;
+  align-items: flex-start;
+  padding: 12px;
+  border-radius: 16px;
+  border: 1px solid rgba(0,0,0,0.08);
+  background: rgba(0,0,0,0.02);
+}
+
+.ppBrandNoteIcon {
+  width: 38px;
+  height: 38px;
+  border-radius: 14px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background: rgba(41, 158, 96, 0.12);
+  border: 1px solid rgba(41, 158, 96, 0.22);
+  color: var(--ppAccent);
+  font-size: 16px;
+}
+
+.ppBrandNoteTitle {
+  font-weight: 900;
+  color: #0b2b4b;
+  font-size: 13.5px;
+}
+
+.ppBrandNoteText {
+  margin-top: 3px;
+  font-weight: 600;
+  color: var(--ppMuted);
+  font-size: 12.4px;
+  line-height: 1.6;
+}
+
+/* SIDEBAR */
+.ppSideCard {
+  position: sticky;
+  top: 120px;
+  background: #fff;
+  border: 1px solid var(--ppBorder);
+  border-radius: 18px;
+  box-shadow: var(--ppShadow);
+  padding: 16px;
+}
+
+.ppSideTitle {
+  font-size: 16px;
+  font-weight: 900;
+  color: #0b2b4b;
+}
+
+.ppSideSub {
+  margin-top: 6px;
+  font-size: 12.5px;
+  line-height: 1.6;
+  color: var(--ppMuted);
+  font-weight: 600;
+}
+
+.ppNav {
+  margin-top: 12px;
+  display: grid;
+  gap: 8px;
+}
+
+.ppNavItem {
+  border: 1px solid rgba(0,0,0,0.08);
+  background: rgba(0,0,0,0.02);
+  border-radius: 14px;
+  padding: 10px 10px;
+  cursor: pointer;
+  text-align: left;
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  transition: transform 0.16s ease, filter 0.16s ease, border-color 0.16s ease;
+}
+.ppNavItem:hover {
+  transform: translateY(-1px);
+  filter: brightness(1.02);
+  border-color: rgba(41, 158, 96, 0.22);
+}
+
+.ppNavDot {
+  width: 10px;
+  height: 10px;
+  border-radius: 999px;
+  background: var(--ppAccent);
+  box-shadow: 0 0 0 6px rgba(41, 158, 96, 0.10);
+  flex: 0 0 auto;
+}
+
+.ppNavText {
+  font-weight: 800;
+  font-size: 12.5px;
+  color: rgba(0,0,0,0.72);
+}
+
+/* mini */
+.ppMini {
+  margin-top: 12px;
+  border-radius: 14px;
+  border: 1px solid rgba(41, 158, 96, 0.18);
+  background: rgba(41, 158, 96, 0.06);
+  padding: 12px;
+}
+
+.ppMiniRow {
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+  padding: 8px 0;
+  border-bottom: 1px dashed rgba(0, 0, 0, 0.10);
+}
+.ppMiniRow:last-child { border-bottom: none; }
+
+.ppMiniLabel {
+  font-size: 12px;
+  color: rgba(0, 0, 0, 0.55);
+  font-weight: 800;
+}
+
+.ppMiniValue {
+  font-size: 12px;
+  color: #0b2b4b;
+  font-weight: 900;
+}
+
+/* buttons */
+.ppSideActions {
+  margin-top: 12px;
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 10px;
+}
+
+.ppBtn {
+  display: inline-flex;
+  gap: 10px;
+  align-items: center;
+  justify-content: center;
+  border-radius: 14px;
+  padding: 12px 12px;
+  text-decoration: none;
+  font-weight: 900;
+  font-size: 13px;
+  transition: transform 0.16s ease, filter 0.16s ease;
+}
+.ppBtn:hover { transform: translateY(-1px); filter: brightness(1.03); }
+
+.ppBtnMail {
+  background: rgba(0, 0, 0, 0.04);
+  border: 1px solid rgba(0, 0, 0, 0.08);
+  color: rgba(0, 0, 0, 0.75);
+}
+
+.ppBtnWa {
+  background: linear-gradient(135deg, var(--ppAccent) 0%, #22c55e 100%);
+  color: #fff;
+  border: 1px solid rgba(41, 158, 96, 0.35);
+}
+
+/* responsive */
+@media (max-width: 980px) {
+  .ppQuick { grid-template-columns: 1fr; }
+  .ppLayout { grid-template-columns: 1fr; }
+  .ppSideCard { position: static; }
+  .ppGrid { grid-template-columns: 1fr; }
+}
+
+@media (max-width: 560px) {
+  .ppHeroTitle { font-size: 26px; }
+  .ppHeroInner { padding: 34px 14px 26px; }
+}

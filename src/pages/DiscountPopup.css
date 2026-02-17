@@ -1,0 +1,377 @@
+/* Popup Overlay */
+.popup-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.7);
+  backdrop-filter: blur(8px);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 9999;
+  animation: fadeIn 0.3s ease-out;
+}
+
+/* Popup Container */
+.popup-container {
+  position: relative;
+  background: linear-gradient(135deg, #fff5f5 0%, #ffffff 50%, #fef3c7 100%);
+  border-radius: 20px;
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.4);
+  width: 65%;
+  max-width: 700px;
+  overflow: hidden;
+  animation: scaleIn 0.3s ease-out;
+  border: 3px solid #fbbf24;
+}
+
+/* Close Button */
+.popup-close-btn {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  z-index: 20;
+  background-color: #fee2e2;
+  border: 2px solid #ef4444;
+  border-radius: 50%;
+  width: 32px;
+  height: 32px;
+  color: #ef4444;
+  font-size: 22px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  line-height: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.popup-close-btn:hover {
+  background-color: #ef4444;
+  color: white;
+  transform: rotate(90deg) scale(1.1);
+}
+
+/* Popup Content */
+.popup-content {
+  position: relative;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  padding: 25px 20px;
+  gap: 15px;
+  z-index: 10;
+}
+
+/* Left Image Section */
+.popup-left-image {
+  flex: 0.8;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.banner-img {
+  width: 100%;
+  max-width: 140px;
+  height: auto;
+  object-fit: contain;
+  filter: drop-shadow(0 4px 8px rgba(0, 0, 0, 0.2));
+  animation: float 3s ease-in-out infinite;
+}
+
+/* Center Section - Offer Details */
+.popup-center {
+  flex: 1.5;
+  text-align: center;
+  color: #1f2937;
+}
+
+.limited-badge {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  margin-bottom: 12px;
+}
+
+.sparkle-icon {
+  font-size: 20px;
+  animation: bounce 1s ease-in-out infinite;
+}
+
+.limited-text {
+  color: #f97316;
+  font-weight: bold;
+  font-size: 13px;
+  text-transform: uppercase;
+  letter-spacing: 1.5px;
+}
+
+/* Title */
+.popup-title {
+  font-size: 32px;
+  font-weight: 900;
+  line-height: 1.1;
+  margin-bottom: 12px;
+  color: #1f2937;
+  background: linear-gradient(135deg, #f97316 0%, #dc2626 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+/* Discount Badge */
+.discount-badge {
+  display: inline-block;
+  background: linear-gradient(135deg, #fbbf24 0%, #f97316 100%);
+  padding: 10px 25px;
+  border-radius: 12px;
+  transform: rotate(-2deg);
+  box-shadow: 0 6px 20px rgba(251, 191, 36, 0.5);
+  margin-bottom: 12px;
+  animation: wobble 2s ease-in-out infinite;
+}
+
+.discount-text {
+  font-size: 38px;
+  font-weight: 900;
+  color: white;
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+  letter-spacing: -1px;
+}
+
+/* Message */
+.popup-message {
+  font-size: 13px;
+  color: #4b5563;
+  line-height: 1.5;
+  margin-bottom: 15px;
+  padding: 0 10px;
+}
+
+/* Countdown Timer */
+.countdown-timer {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  background: linear-gradient(135deg, #fef3c7 0%, #fed7aa 100%);
+  border: 2px solid #fbbf24;
+  padding: 10px 18px;
+  border-radius: 10px;
+  margin-bottom: 15px;
+}
+
+.timer-icon {
+  font-size: 20px;
+}
+
+.timer-label {
+  font-size: 11px;
+  color: #92400e;
+  margin: 0;
+  font-weight: 600;
+}
+
+.timer-value {
+  font-size: 22px;
+  font-weight: bold;
+  color: #f97316;
+  margin: 0;
+}
+
+/* Shop Now Button */
+.shop-now-btn {
+  background: linear-gradient(135deg, #fbbf24 0%, #f97316 100%);
+  color: white;
+  font-size: 15px;
+  font-weight: bold;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  padding: 10px 30px;
+  border: none;
+  border-radius: 25px;
+  cursor: pointer;
+  box-shadow: 0 6px 20px rgba(251, 191, 36, 0.4);
+  transition: all 0.3s ease;
+}
+
+.shop-now-btn:hover {
+  background: linear-gradient(135deg, #f59e0b 0%, #ea580c 100%);
+  transform: translateY(-2px);
+  box-shadow: 0 8px 25px rgba(251, 191, 36, 0.6);
+}
+
+/* Right Image Section */
+.popup-right-image {
+  flex: 0.8;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.image-container {
+  position: relative;
+  background: white;
+  padding: 5px;
+  border-radius: 12px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+  transition: transform 0.3s ease;
+}
+
+.image-container:hover {
+  transform: scale(1.05);
+}
+
+.spoffer-img {
+  width: 100%;
+  max-width: 130px;
+  height: auto;
+  border-radius: 10px;
+  display: block;
+}
+
+.hot-deal-badge {
+  position: absolute;
+  top: -8px;
+  right: -8px;
+  background: linear-gradient(135deg, #ef4444 0%, #dc2626 100%);
+  color: white;
+  font-size: 11px;
+  font-weight: 900;
+  padding: 6px 12px;
+  border-radius: 20px;
+  box-shadow: 0 4px 12px rgba(239, 68, 68, 0.5);
+  transform: rotate(12deg);
+  animation: pulse 2s ease-in-out infinite;
+}
+
+/* Animations */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes scaleIn {
+  from {
+    opacity: 0;
+    transform: scale(0.8);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+@keyframes pulse {
+  0%, 100% {
+    opacity: 1;
+    transform: scale(1) rotate(12deg);
+  }
+  50% {
+    opacity: 0.8;
+    transform: scale(1.1) rotate(12deg);
+  }
+}
+
+@keyframes bounce {
+  0%, 100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-8px);
+  }
+}
+
+@keyframes wobble {
+  0%, 100% {
+    transform: rotate(-2deg);
+  }
+  50% {
+    transform: rotate(2deg);
+  }
+}
+
+@keyframes float {
+  0%, 100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-10px);
+  }
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .popup-container {
+    width: 90%;
+    max-width: 500px;
+  }
+
+  .popup-content {
+    flex-direction: column;
+    padding: 20px 15px;
+    gap: 15px;
+  }
+
+  .popup-left-image,
+  .popup-right-image {
+    flex: auto;
+  }
+
+  .banner-img,
+  .spoffer-img {
+    max-width: 100px;
+  }
+
+  .popup-center {
+    flex: auto;
+  }
+
+  .popup-title {
+    font-size: 26px;
+  }
+
+  .discount-text {
+    font-size: 32px;
+  }
+
+  .popup-message {
+    font-size: 12px;
+  }
+
+  .timer-value {
+    font-size: 20px;
+  }
+
+  .shop-now-btn {
+    font-size: 14px;
+    padding: 10px 25px;
+  }
+}
+
+@media (max-width: 480px) {
+  .popup-container {
+    width: 95%;
+  }
+
+  .popup-title {
+    font-size: 22px;
+  }
+
+  .discount-text {
+    font-size: 28px;
+  }
+
+  .banner-img,
+  .spoffer-img {
+    max-width: 80px;
+  }
+}

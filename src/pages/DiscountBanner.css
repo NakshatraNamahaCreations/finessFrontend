@@ -1,0 +1,104 @@
+.banner-container {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  flex-wrap: wrap;
+  padding: 50px 15px;
+  max-width: 1500px;
+  margin: 0 auto;
+}
+
+.banner-card {
+  background-color: #ffffff;
+  border-radius: 15px;
+  width: 100%;
+  max-width: 650px;
+  text-align: center;
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  flex: 1;
+  position: relative;
+  overflow: hidden; /* Ensure image doesn't spill outside the rounded corners */
+}
+
+.banner-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+}
+
+.banner-content {
+  position: absolute;
+  top: 20px;
+  left: 50%;
+  transform: translateX(-50%);
+  color: #fff;
+  animation: fadeIn 1.5s ease-in-out;
+  text-align: center;
+  z-index: 2;
+}
+
+.banner-title {
+  font-size: 24px;
+  font-weight: bold;
+  color: #ffffff;
+  margin: 10px 0;
+}
+
+.banner-subtitle {
+  font-size: 14px;
+  color: #ff9800; /* Orange color for the expiration text */
+  margin: 10px 0;
+}
+
+.shop-now-button {
+  background-color: #4caf50; /* Green color for the button */
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 16px;
+  margin-top: 15px;
+  transition: background-color 0.3s ease;
+}
+
+.shop-now-button:hover {
+  background-color: #45a049; /* Darker green on hover */
+}
+
+.banner-image {
+  width: 100%;
+  border-top-left-radius: 15px;
+  border-top-right-radius: 15px;
+  height: 300px; /* Fixed height for images */
+  object-fit: cover;
+}
+
+/* Animation for text fade-in */
+@keyframes fadeIn {
+  0% {
+    opacity: 0;
+    transform: translateX(-50%) translateY(-20px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateX(-50%) translateY(0);
+  }
+}
+
+/* Responsive Layout */
+@media (max-width: 768px) {
+  .banner-container {
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+  }
+
+  .banner-card {
+    max-width: 100%;
+  }
+
+  .banner-image {
+    height: 250px; /* Smaller image height on mobile */
+  }
+}

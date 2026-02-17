@@ -1,0 +1,83 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap');
+
+.features-section {
+  padding: 60px 0;
+  background-color: #fff;
+  display: flex;
+  justify-content: center;
+}
+
+.features-container {
+  display: flex;
+  gap: 20px;
+  max-width: 1300px;
+  width: 95%;
+  flex-wrap: wrap;
+}
+
+.feature-card {
+  flex: 1;
+  min-width: 320px;
+  display: flex;
+  align-items: center;
+  padding: 30px 25px;
+  border-radius: 15px;
+  transition: all 0.3s ease;
+}
+
+/* The white circular holder from your screenshot */
+.icon-holder {
+  background: #ffffff;
+  width: 65px;
+  height: 65px;
+  min-width: 65px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-right: 20px;
+  font-size: 26px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+}
+
+.feature-info h4 {
+  font-family: 'Poppins', sans-serif;
+  font-size: 1.1rem;
+  font-weight: 700;
+  color: #1a3c34;
+  margin: 0 0 5px 0;
+}
+
+.feature-info p {
+  font-family: 'Poppins', sans-serif;
+  font-size: 0.9rem;
+  color: #5c5c5c;
+  line-height: 1.5;
+  margin: 0;
+}
+
+/* Colors matching your screenshot exactly */
+.card-natural {
+  background-color: #fce7e4; /* Soft Pink/Peach */
+}
+.card-natural .icon-holder { color: #27ae60; }
+
+.card-health {
+  background-color: #d1f7e8; /* Soft Mint Green */
+}
+.card-health .icon-holder { color: #27ae60; }
+
+.card-shine {
+  background-color: #ffecd2; /* Soft Cream/Yellow */
+}
+.card-shine .icon-holder { color: #e67e22; }
+
+.feature-card:hover {
+  transform: translateY(-5px);
+}
+
+@media (max-width: 768px) {
+  .features-container {
+    flex-direction: column;
+  }
+}

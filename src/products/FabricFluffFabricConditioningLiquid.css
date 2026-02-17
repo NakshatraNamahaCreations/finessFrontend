@@ -1,0 +1,466 @@
+/* Page background like screenshot */
+.ff2-page {
+  min-height: 100vh;
+  background: #f6f7fb;
+  padding: 18px 26px 40px;
+  box-sizing: border-box;
+  font-family: system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif;
+  color: #0f172a;
+}
+
+/* Breadcrumb */
+.ff2-breadcrumb {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 13px;
+  padding: 20px 60px;
+  color: #64748b;
+  margin-bottom: 14px;
+}
+
+.ff2-sep {
+  color: #cbd5e1;
+}
+.ff2-crumbActive {
+  color: #0f172a;
+  font-weight: 800;
+}
+
+/* Layout */
+.ff2-layout {
+  display: grid;
+  grid-template-columns: 320px 1fr;
+  gap: 28px;
+  align-items: start;
+  padding: 10px 60px;
+}
+
+/* Sidebar card */
+.ff2-sideCard {
+  background: #ffffff;
+  border: 1px solid #e7eaf0;
+  border-radius: 18px;
+  padding: 16px;
+  box-shadow: 0 18px 40px rgba(15, 23, 42, 0.06);
+}
+.ff2-sideTitle {
+  font-weight: 900;
+  font-size: 15px;
+}
+.ff2-sideDivider {
+  height: 1px;
+  background: #eef2f7;
+  margin: 12px 0 14px;
+}
+
+/* All products pill */
+.ff2-allProducts {
+  width: 100%;
+  border-radius: 14px;
+  border: 1px solid #b7f0d6;
+  background: #edfff7;
+  padding: 12px 12px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-weight: 900;
+  cursor: pointer;
+}
+.ff2-allProducts.active {
+  outline: 2px solid rgba(16, 185, 129, 0.25);
+}
+
+.ff2-pillCount {
+  min-width: 30px;
+  height: 22px;
+  padding: 0 8px;
+  border-radius: 999px;
+  background: #ffffff;
+  border: 1px solid #dbe6de;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 900;
+  color: #0f172a;
+  font-size: 12px;
+}
+
+/* Section label */
+.ff2-sideSectionLabel {
+  margin-top: 14px;
+  font-size: 12px;
+  font-weight: 900;
+  letter-spacing: 0.08em;
+  color: #64748b;
+}
+
+/* Side item */
+.ff2-sideItem {
+  width: 100%;
+  margin-top: 12px;
+  border: 0;
+  background: transparent;
+  padding: 10px 10px;
+  border-radius: 14px;
+  cursor: pointer;
+
+  display: grid;
+  grid-template-columns: 10px 1fr auto;
+  gap: 10px;
+  align-items: center;
+}
+.ff2-sideItem:hover {
+  background: #f7f9fc;
+}
+.ff2-sideItem.active {
+  background: #f7f9fc;
+}
+.ff2-dot {
+  width: 7px;
+  height: 7px;
+  border-radius: 999px;
+  background: #cbd5e1;
+}
+.ff2-sideItemText {
+  text-align: left;
+  font-size: 13px;
+  color: #0f172a;
+  font-weight: 650;
+  line-height: 1.25;
+}
+.ff2-countBubble {
+  min-width: 24px;
+  height: 20px;
+  padding: 0 8px;
+  border-radius: 999px;
+  background: #f1f5f9;
+  border: 1px solid #e2e8f0;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 900;
+  font-size: 12px;
+  color: #0f172a;
+}
+
+/* Tip card (dark teal) */
+.ff2-tipCard {
+  margin-top: 18px;
+  border-radius: 18px;
+  padding: 18px;
+  color: #e6fffb;
+  background: radial-gradient(
+      1200px 500px at -20% -10%,
+      rgba(56, 189, 248, 0.18),
+      transparent 45%
+    ),
+    linear-gradient(135deg, #0b3a40, #0a2a33);
+  box-shadow: 0 18px 40px rgba(15, 23, 42, 0.14);
+}
+.ff2-tipPill {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 6px 12px;
+  border-radius: 999px;
+  font-weight: 900;
+  font-size: 11px;
+  letter-spacing: 0.08em;
+  background: rgba(16, 185, 129, 0.16);
+  border: 1px solid rgba(16, 185, 129, 0.35);
+  color: #b6ffe2;
+}
+.ff2-tipTitle {
+  margin-top: 12px;
+  font-size: 18px;
+  font-weight: 900;
+  line-height: 1.25;
+  color: #eafff8;
+}
+.ff2-tipSub {
+  margin-top: 10px;
+  font-size: 13px;
+  color: rgba(230, 255, 251, 0.8);
+}
+
+/* Content header row */
+.ff2-content {
+  padding-top: 2px;
+}
+.ff2-topRow {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 22px;
+  margin-bottom: 18px;
+}
+.ff2-title {
+  margin: 0;
+  font-size: 34px;
+  font-weight: 900;
+  letter-spacing: -0.02em;
+}
+.ff2-subtitle {
+  margin: 6px 0 0;
+  color: #64748b;
+  font-size: 14px;
+  font-weight: 650;
+}
+
+/* Sort controls */
+.ff2-sortWrap {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 10px;
+}
+.ff2-sortLine {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.ff2-sortLabel {
+  font-size: 13px;
+  color: #64748b;
+  font-weight: 900;
+}
+.ff2-sortSelect {
+  height: 40px;
+  padding: 0 14px;
+  border-radius: 12px;
+  border: 1px solid #e2e8f0;
+  background: #ffffff;
+  font-weight: 850;
+  font-size: 13px;
+  outline: none;
+}
+.ff2-showingPill {
+  height: 34px;
+  padding: 0 14px;
+  border-radius: 999px;
+  border: 1px solid #e2e8f0;
+  background: #ffffff;
+  font-size: 13px;
+  color: #0f172a;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 10px 25px rgba(15, 23, 42, 0.06);
+}
+
+/* Products area: card + empty space */
+.ff2-productsArea {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 22px;
+  align-items: stretch;
+}
+
+
+
+/* Card */
+.ff2-card {
+  background: #ffffff;
+  border: 1px solid #e7eaf0;
+  border-radius: 18px;
+  overflow: hidden;
+  box-shadow: 0 18px 40px rgba(15, 23, 42, 0.06);
+}
+.ff2-cardTop {
+  padding: 14px 14px 0;
+}
+.ff2-imgArea {
+  height: 240px;
+  border-radius: 16px;
+  background: radial-gradient(900px 250px at 50% 35%, #f2f5f9, #ffffff);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+}
+.ff2-img {
+  width: 170px;
+  height: 220px;
+  object-fit: contain;
+  display: block;
+}
+
+.ff2-cardBody {
+  padding: 14px 14px 16px;
+}
+.ff2-productTitle {
+  font-size: 14px;
+  font-weight: 900;
+  color: #0f172a;
+  line-height: 1.25;
+  margin-bottom: 8px;
+}
+.ff2-price {
+  font-size: 14px;
+  font-weight: 900;
+  color: #0b5563;
+  margin-bottom: 12px;
+}
+
+/* Pack dropdown */
+.ff2-packSelect {
+  width: 100%;
+  height: 42px;
+  border-radius: 12px;
+  border: 1px solid #e2e8f0;
+  background: #ffffff;
+  padding: 0 12px;
+  font-weight: 850;
+  outline: none;
+}
+
+/* Actions row like screenshot (stepper + big button) */
+.ff2-actions {
+  margin-top: 12px;
+  display: grid;
+  grid-template-columns: 120px 1fr;
+  gap: 12px;
+  align-items: center;
+}
+
+.ff2-stepper {
+  height: 44px;
+  border-radius: 12px;
+  border: 1px solid #e2e8f0;
+  background: #ffffff;
+  display: grid;
+  grid-template-columns: 40px 1fr 40px;
+  overflow: hidden;
+}
+.ff2-stepBtn {
+  border: 0;
+  background: #f8fafc;
+  cursor: pointer;
+  font-size: 18px;
+  font-weight: 900;
+  color: #0f172a;
+}
+.ff2-stepBtn:hover {
+  background: #f1f5f9;
+}
+.ff2-stepValue {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 900;
+  color: #0f172a;
+  font-size: 14px;
+}
+
+/* Button */
+.ff2-addBtn {
+  height: 44px;
+  border: 1px solid #0b5563;
+  background: #0b5563;
+  color: #ffffff;
+  border-radius: 12px;
+  cursor: pointer;
+  font-weight: 900;
+  font-size: 13px;
+}
+.ff2-addBtn:hover {
+  filter: brightness(0.96);
+}
+
+.ff2-empty {
+  min-height: 400px;
+}
+
+/* Responsive */
+@media (max-width: 1080px) {
+  .ff2-layout {
+    grid-template-columns: 1fr;
+  }
+  .ff2-sortWrap {
+    align-items: flex-start;
+  }
+  .ff2-productsArea {
+    grid-template-columns: 1fr;
+  }
+  .ff2-card {
+    max-width: 380px;
+  }
+}
+
+@media (max-width: 640px) {
+  .ff2-page {
+    padding: 16px 14px 30px;
+  }
+  .ff2-topRow {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+  .ff2-title {
+    font-size: 26px;
+  }
+}
+
+
+.ff2-cardTop {
+  position: relative;
+}
+
+/* Wishlist Button */
+.ff2-wishlistBtn {
+  position: absolute;
+  top: 14px;
+  left: 14px;
+
+  width: 42px;
+  height: 42px;
+  border-radius: 50%;
+  border: none;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  background: rgba(255,255,255,0.85);
+  backdrop-filter: blur(6px);
+
+  box-shadow: 0 6px 18px rgba(0,0,0,0.12);
+  cursor: pointer;
+
+  transition: all 0.25s ease;
+  z-index: 5;
+}
+
+/* Icon */
+.ff2-wishlistBtn svg {
+  font-size: 18px;
+  color: #444;
+  transition: all 0.25s ease;
+}
+
+/* Hover */
+.ff2-wishlistBtn:hover {
+  transform: scale(1.08);
+  box-shadow: 0 10px 24px rgba(0,0,0,0.18);
+}
+
+/* Active state */
+.ff2-wishlistBtn.active svg {
+  color: #e63946;
+  transform: scale(1.15);
+}
+
+/* Click animation */
+.ff2-wishlistBtn:active {
+  transform: scale(0.9);
+}
+
+@keyframes heartPop {
+  0% { transform: scale(0.8); }
+  50% { transform: scale(1.25); }
+  100% { transform: scale(1); }
+}
+
+.ff2-wishlistBtn.active svg {
+  animation: heartPop 0.3s ease;
+}

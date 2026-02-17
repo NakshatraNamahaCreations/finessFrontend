@@ -1,0 +1,219 @@
+/* ✅ Force Poppins for this section */
+.finesseBannerSection,
+.finesseBannerSection * {
+  font-family: "Poppins", sans-serif;
+}
+
+.finesseBannerSection {
+  width: 100%;
+  padding: 16px 0;
+}
+
+/* ✅ WRAPPER: overflow visible so image can go outside */
+.finesseBannerWrap {
+  position: relative;
+  width: min(1200px, 92vw);
+  margin: 0 auto;
+  overflow: visible; /* ✅ important */
+  transform: translateY(10px);
+  opacity: 0;
+  transition: transform 700ms ease, opacity 700ms ease;
+}
+
+.finesseBannerWrap.isVisible {
+  transform: translateY(0px);
+  opacity: 1;
+}
+
+/* ✅ INNER BANNER: keeps rounded corners + clips pattern/background */
+.finesseBannerInner {
+  position: relative;
+  border-radius: 18px;
+  overflow: hidden;
+  background: #299e60;
+  min-height: 240px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  padding: 28px 72px;
+  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.12);
+}
+
+/* subtle pattern like screenshot */
+.finesseBannerInner::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  opacity: 0.18;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='140' viewBox='0 0 220 140'%3E%3Cg fill='none' stroke='%230b4a2b' stroke-width='2'%3E%3Cpath d='M32 92c18-16 38-16 56 0'/%3E%3Cpath d='M148 38c10 0 18 8 18 18s-8 18-18 18-18-8-18-18 8-18 18-18z'/%3E%3Cpath d='M74 30c10 8 10 22 0 30-10-8-10-22 0-30z'/%3E%3Cpath d='M188 104c-10-8-10-22 0-30 10 8 10 22 0 30z'/%3E%3Cpath d='M120 92c0 16-14 28-28 28 0-16 14-28 28-28z'/%3E%3Cpath d='M32 44c0 18 16 32 32 32 0-18-16-32-32-32z'/%3E%3C/g%3E%3C/svg%3E");
+  background-repeat: repeat;
+  background-size: 240px 160px;
+  filter: blur(0.2px);
+  pointer-events: none;
+}
+
+.finesseBannerInner::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(circle at 50% 40%, rgba(255, 255, 255, 0.12), transparent 55%);
+  pointer-events: none;
+}
+
+/* ✅ Images (NOT clipped because they are outside inner banner) */
+.finesseImg {
+  position: absolute;
+  z-index: 5; /* ✅ put above banner */
+  user-select: none;
+  pointer-events: none;
+  will-change: transform;
+  filter: drop-shadow(0 18px 30px rgba(0, 0, 0, 0.22));
+}
+
+/* ✅ Left image outside container */
+.finesseImgLeft {
+  left: -120px;         /* ✅ outside */
+  bottom: -65px;        /* ✅ outside */
+  height: 500px;        /* adjust as per your image */
+  animation: finesseFloat 3.6s ease-in-out infinite;
+}
+
+/* ✅ Right image stays visually inside */
+.finesseImgRight {
+  right: 18px;
+  top: 50%;
+  transform: translateY(-50%);
+  height: 170px;
+  animation: finesseFloat2 4.2s ease-in-out infinite;
+}
+
+/* Center Content */
+.finesseContent {
+  position: relative;
+  z-index: 3;
+  max-width: 760px;
+  text-align: center;
+  color: #ffffff;
+}
+
+.finesseHeading {
+  margin: 0 0 10px 0;
+  font-size: 28px;
+  line-height: 1.15;
+  font-weight: 800;
+  letter-spacing: 0.2px;
+}
+
+.finesseText p {
+  margin: 8px 0;
+  font-size: 15px;
+  line-height: 1.55;
+  font-weight: 400;
+  opacity: 0.95;
+}
+
+.finesseActions {
+  margin-top: 16px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 14px;
+  flex-wrap: wrap;
+}
+
+/* Button */
+.finesseBtn {
+  background: #ffffff;
+  color: #1c5f3b;
+  border: none;
+  border-radius: 999px;
+  padding: 11px 16px;
+  font-weight: 700;
+  font-size: 14px;
+  cursor: pointer;
+
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+
+  transform: translateY(0);
+  transition: transform 180ms ease, box-shadow 180ms ease;
+  box-shadow: 0 14px 28px rgba(0, 0, 0, 0.16);
+}
+
+.finesseBtn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 18px 35px rgba(0, 0, 0, 0.18);
+}
+
+.finesseArrow {
+  display: inline-block;
+  transform: translateX(0);
+  transition: transform 180ms ease;
+}
+
+.finesseBtn:hover .finesseArrow {
+  transform: translateX(3px);
+}
+
+.finesseHint {
+  font-size: 12px;
+  font-weight: 500;
+  opacity: 0.92;
+  padding: 8px 12px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.14);
+  backdrop-filter: blur(6px);
+}
+
+/* Animations */
+@keyframes finesseFloat {
+  0%, 100% { transform: translateY(0px) translateX(0px); }
+  50% { transform: translateY(-7px) translateX(2px); }
+}
+
+@keyframes finesseFloat2 {
+  0%, 100% { transform: translateY(-50%) translateX(0px); }
+  50% { transform: translateY(calc(-50% - 7px)) translateX(-2px); }
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+  .finesseBannerInner {
+    padding: 22px 18px;
+    min-height: 260px;
+  }
+
+  .finesseImgLeft {
+    left: -70px;
+    bottom: -25px;
+    height: 240px;
+  }
+
+  .finesseImgRight {
+    height: 140px;
+    right: 6px;
+  }
+
+  .finesseHeading {
+    font-size: 22px;
+  }
+
+  .finesseText p {
+    font-size: 14px;
+  }
+}
+
+@media (max-width: 520px) {
+  .finesseImgLeft,
+  .finesseImgRight {
+    display: none;
+  }
+
+  .finesseBannerInner {
+    min-height: 220px;
+    padding: 22px 14px;
+  }
+}

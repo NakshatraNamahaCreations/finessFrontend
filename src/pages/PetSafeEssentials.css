@@ -1,0 +1,118 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap');
+
+.essentials-section {
+  padding: 100px 0;
+  background-color: #e9f5f9; /* Soft blue background from screenshot */
+  position: relative;
+  overflow: hidden;
+  font-family: 'Poppins', sans-serif;
+}
+
+.essentials-container {
+  max-width: 1300px;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 60px;
+  padding: 0 40px;
+  z-index: 5;
+  position: relative;
+}
+
+/* Image Styling */
+.essentials-image-side {
+  flex: 1;
+  position: relative;
+  display: flex;
+  justify-content: center;
+}
+
+.product-main-wrapper {
+  position: relative;
+  z-index: 2;
+  transition: transform 0.5s ease;
+}
+
+.essentials-img {
+  max-width: 100%;
+  height: auto;
+  filter: drop-shadow(0 20px 40px rgba(0,0,0,0.1));
+}
+
+/* Content Styling */
+.essentials-content-side {
+  flex: 1;
+}
+
+.essentials-label {
+  color: #e67e22; /* Orange accent color from screenshot */
+  font-weight: 700;
+  font-size: 1rem;
+  display: block;
+  margin-bottom: 15px;
+  font-style: italic;
+}
+
+.essentials-title {
+  font-size: 3.5rem;
+  font-weight: 800;
+  color: #1a3c34; /* Dark green/black for readability */
+  line-height: 1.1;
+  margin-bottom: 25px;
+}
+
+.essentials-description {
+  color: #555;
+  font-size: 1.1rem;
+  line-height: 1.7;
+  margin-bottom: 40px;
+  max-width: 500px;
+}
+
+/* Pill Button Styling */
+.shop-now-pill {
+  background-color: #ffffff;
+  color: #1a3c34;
+  border: 1px solid #ddd;
+  padding: 14px 45px;
+  font-size: 1rem;
+  font-weight: 600;
+  border-radius: 50px; /* Perfect pill shape from screenshot */
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+}
+
+.shop-now-pill:hover {
+  background-color: #1a3c34;
+  color: #fff;
+  transform: translateY(-3px);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+}
+
+/* Decorative Sparkles */
+.sparkle {
+  position: absolute;
+  color: #34d399; /* Mint green sparkle */
+  font-size: 1.5rem;
+  z-index: 1;
+}
+
+.sp-1 { top: 10%; left: 10%; animation: blink 3s infinite; }
+.sp-2 { bottom: 15%; right: 5%; animation: blink 4s infinite 1s; }
+
+@keyframes blink {
+  0%, 100% { opacity: 0.2; transform: scale(1); }
+  50% { opacity: 1; transform: scale(1.2); }
+}
+
+/* Mobile Responsive */
+@media (max-width: 992px) {
+  .essentials-container {
+    flex-direction: column;
+    text-align: center;
+  }
+  .essentials-title { font-size: 2.5rem; }
+  .essentials-description { margin: 0 auto 30px; }
+}

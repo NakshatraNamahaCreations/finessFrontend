@@ -1,0 +1,205 @@
+@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap");
+
+.heroSlider {
+  width: 100%;
+  overflow: hidden;
+  font-family: "Poppins", sans-serif;
+}
+
+/* ✅ Fix slick layout spacing */
+.heroSlider .slick-slider,
+.heroSlider .slick-list,
+.heroSlider .slick-track {
+  height: 100%;
+}
+
+.heroSlide {
+  outline: none;
+}
+
+/* ✅ IMPORTANT FIX: make banner height visible */
+.heroBg {
+  position: relative;
+  width: 100%;
+  min-height: 100vh;              /* ✅ real banner height */
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  display: flex;
+  align-items: center;
+  margin-top: -100px;
+}
+
+/* ✅ Attractive overlay (left readable + slight dark) */
+.heroOverlay {
+  position: absolute;
+  inset: 0;
+  /* background:
+    linear-gradient(
+      90deg,
+      rgba(255, 255, 255, 0.88) 0%,
+      rgba(255, 255, 255, 0.60) 35%,
+      rgba(255, 255, 255, 0.18) 62%,
+      rgba(0, 0, 0, 0.0) 100%
+    ),
+    radial-gradient(
+      900px 520px at 20% 15%,
+      rgba(255, 255, 255, 0.45) 0%,
+      transparent 70%
+    ); */
+}
+
+/* ✅ Left content wrap matches banner height */
+.heroContentWrap {
+  position: relative;
+  z-index: 2;
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 0 24px;
+  width: 100%;
+  min-height: 85vh;              /* ✅ same as heroBg */
+  display: flex;
+  align-items: center;
+}
+
+.heroText {
+  max-width: 640px;
+}
+
+.heroPill {
+  display: inline-flex;
+  padding: 10px 16px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.78);
+  border: 1px solid rgba(0, 0, 0, 0.06);
+  font-size: 13px;
+  font-weight: 500;
+  color: rgba(16, 32, 29, 0.78);
+  box-shadow: 0 10px 24px rgba(0, 0, 0, 0.08);
+  backdrop-filter: blur(8px);
+}
+
+.heroTitle {
+  margin: 18px 0 12px;
+  font-size: 58px;
+  line-height: 1.08;
+  letter-spacing: -0.02em;
+  font-weight: 650;
+  color: #10201d;
+}
+
+.heroDesc {
+  margin: 0 0 26px;
+  font-size: 17px;
+  line-height: 1.75;
+  color: rgba(16, 32, 29, 0.78);
+  max-width: 520px;
+}
+
+.heroBtn {
+  border: none;
+  border-radius: 14px;
+  padding: 16px 26px;
+  font-size: 15px;
+  font-weight: 600;
+  background: #234b45;
+  color: #fff;
+  cursor: pointer;
+  box-shadow: 0 18px 40px rgba(35, 75, 69, 0.18);
+  transition: transform 0.2s ease, background 0.2s ease;
+}
+
+.heroBtn:hover {
+  background: #1b3b36;
+  transform: translateY(-2px);
+}
+
+/* ✅ Bottom strip so dots visible on any banner */
+.dots-strip {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  height: 70px;
+  background: linear-gradient(
+    180deg,
+    rgba(0, 0, 0, 0) 0%,
+    rgba(0, 0, 0, 0.22) 100%
+  );
+  z-index: 1;
+  pointer-events: none;
+}
+
+/* ✅ Dots always visible */
+.slick-dots {
+  bottom: 18px !important;
+  z-index: 5;
+}
+
+.slick-dots li {
+  width: 34px !important;
+  margin: 20px 6px !important;
+}
+
+.thin-dot {
+  width: 30%;
+  height: 10px;
+  border-radius: 999px;
+  background: rgba(43, 66, 40, 0.918);
+  transition: 0.25s ease;
+}
+
+.slick-dots li.slick-active .thin-dot {
+  background: rgba(255, 255, 255, 0.98);
+  transform: scaleX(1.35);
+}
+
+.slick-dots li button:before {
+  display: none !important;
+}
+
+/* fade pointer fix */
+.slick-slide {
+  pointer-events: none;
+}
+.slick-slide.slick-active {
+  pointer-events: auto;
+}
+
+/* responsive */
+@media (max-width: 1024px) {
+  .heroBg,
+  .heroContentWrap {
+    min-height: 70vh;
+  }
+  .heroTitle {
+    font-size: 44px;
+  }
+}
+
+@media (max-width: 600px) {
+  .heroBg,
+  .heroContentWrap {
+    min-height: 68vh;
+  }
+  .heroTitle {
+    font-size: 34px;
+    line-height: 1.15;
+  }
+  .heroDesc {
+    font-size: 15px;
+  }
+  .heroBtn {
+    width: 100%;
+  }
+
+  /* stronger overlay on mobile */
+  .heroOverlay {
+    background: linear-gradient(
+      180deg,
+      rgba(255, 255, 255, 0.90) 0%,
+      rgba(255, 255, 255, 0.65) 55%,
+      rgba(255, 255, 255, 0.20) 100%
+    );
+  }
+}

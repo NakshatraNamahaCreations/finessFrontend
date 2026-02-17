@@ -1,0 +1,430 @@
+/* Footer.css */
+@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap");
+
+:root {
+  --fe-card: rgba(255, 255, 255, 0.08);
+  --fe-border: rgba(255, 255, 255, 0.14);
+  --fe-text: rgba(255, 255, 255, 0.94);
+  --fe-muted: rgba(255, 255, 255, 0.72);
+
+  /* ✅ accents */
+  --fe-accent: #2ee59d;
+  --fe-accent2: #2aa8ff;
+}
+
+/* ✅ LIGHT CLEAN BACKGROUND */
+.fe-footer {
+  font-family: "Poppins", system-ui, sans-serif;
+  color: var(--fe-text);
+  margin-top: 70px;
+
+  /* very light, premium */
+  background: linear-gradient(180deg, #f9fcff 0%, #eef6ff 45%, #ffffff 100%);
+}
+
+/* TOP FEATURE BAR */
+.fe-feature-wrap {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 28px 16px 16px;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 16px;
+}
+
+.fe-feature {
+  background: #ffffff;
+  border: 1px solid rgba(6, 42, 74, 0.1);
+  border-radius: 16px;
+  padding: 18px 20px;
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+  color: #052035;
+  box-shadow: 0 10px 26px rgba(5, 32, 53, 0.06);
+}
+
+.fe-feature:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 16px 36px rgba(5, 32, 53, 0.12);
+}
+
+.fe-feature-icon {
+  width: 52px;
+  height: 52px;
+  border-radius: 14px;
+  background: linear-gradient(135deg, rgba(42, 168, 255, 0.22), rgba(46, 229, 157, 0.18));
+  border: 1px solid rgba(42, 168, 255, 0.28);
+  color: #0b6fb9;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.5rem;
+}
+
+.fe-ftitle {
+  font-weight: 800;
+  font-size: 15px;
+  margin-bottom: 3px;
+  letter-spacing: 0.2px;
+}
+
+.fe-fsub {
+  font-size: 13px;
+  color: rgba(5, 32, 53, 0.72);
+}
+
+/* MAIN FOOTER */
+.fe-main {
+  position: relative;
+  overflow: hidden;
+  border-top: 1px solid rgba(6, 42, 74, 0.08);
+
+  /* ✅ keep footer deep for contrast */
+  background: radial-gradient(900px 520px at 15% 0%, rgba(42, 168, 255, 0.22), transparent 55%),
+    radial-gradient(820px 520px at 85% 30%, rgba(46, 229, 157, 0.14), transparent 55%),
+    linear-gradient(135deg, #062a4a, #041b2f);
+}
+
+.fe-pattern {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  opacity: 0.18;
+  background-image: radial-gradient(rgba(255, 255, 255, 0.16) 1px, transparent 1px);
+  background-size: 22px 22px;
+  mask-image: radial-gradient(700px 380px at 50% 0%, rgba(0, 0, 0, 1), transparent 70%);
+}
+
+.fe-glow {
+  position: absolute;
+  width: 520px;
+  height: 520px;
+  border-radius: 50%;
+  filter: blur(90px);
+  opacity: 0.45;
+  pointer-events: none;
+}
+
+.fe-glow-1 {
+  left: -200px;
+  top: -80px;
+  background: rgba(42, 168, 255, 0.25);
+}
+
+.fe-glow-2 {
+  right: -220px;
+  bottom: -100px;
+  background: rgba(46, 229, 157, 0.18);
+}
+
+.fe-inner {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 60px 20px 40px;
+  display: grid;
+  grid-template-columns: 1.4fr 1fr 1fr 1fr;
+  gap: 40px;
+  position: relative;
+  z-index: 2;
+}
+
+.fe-brandName {
+  font-size: 24px;
+  font-weight: 800;
+  letter-spacing: 0.4px;
+}
+
+.fe-tagline {
+  margin-top: 8px;
+  color: var(--fe-muted);
+  font-size: 14px;
+  line-height: 1.6;
+  max-width: 380px;
+}
+
+.fe-logoRow {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.fe-mark {
+  width: 58px;
+  height: 58px;
+  border-radius: 16px;
+  background: linear-gradient(135deg, var(--fe-accent2), var(--fe-accent));
+  color: #041a22;
+  font-weight: 900;
+  font-size: 1.6rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 14px 34px rgba(42, 168, 255, 0.18);
+}
+
+/* Contact */
+.fe-contactCard {
+  margin: 24px 0 20px;
+  background: rgba(255, 255, 255, 0.1);
+  border: 1px solid var(--fe-border);
+  border-radius: 16px;
+  padding: 18px 20px;
+  backdrop-filter: blur(10px);
+}
+
+.fe-contactLine {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-size: 14.5px;
+  margin: 10px 0;
+}
+
+.fe-contact-icon {
+  color: var(--fe-accent2);
+  font-size: 1.2rem;
+}
+
+.fe-contactLine a {
+  color: white;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.fe-contactLine a:hover {
+  color: var(--fe-accent);
+  text-decoration: underline;
+}
+
+.fe-contactHours {
+  margin-top: 12px;
+  font-size: 13px;
+  color: var(--fe-muted);
+}
+
+/* Social */
+.fe-socialRow {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.fe-follow {
+  color: var(--fe-muted);
+  font-size: 14px;
+  font-weight: 500;
+}
+
+.fe-social {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.1);
+  border: 1px solid var(--fe-border);
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.2s ease;
+  text-decoration: none;
+}
+
+.fe-social:hover {
+  background: var(--fe-accent2);
+  border-color: var(--fe-accent2);
+  transform: translateY(-3px);
+}
+
+/* Columns */
+.fe-title {
+  font-size: 17px;
+  font-weight: 700;
+  margin-bottom: 18px;
+  position: relative;
+}
+
+.fe-title::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -8px;
+  width: 40px;
+  height: 3px;
+  background: linear-gradient(90deg, var(--fe-accent2), var(--fe-accent));
+  border-radius: 2px;
+}
+
+.fe-link {
+  display: block;
+  padding: 9px 0;
+  color: rgba(255, 255, 255, 0.75);
+  font-size: 14.5px;
+  text-decoration: none;
+  transition: all 0.2s ease;
+}
+
+.fe-link:hover {
+  color: white;
+  transform: translateX(6px);
+}
+
+/* Bottom */
+.fe-bottom {
+  border-top: 1px solid rgba(255, 255, 255, 0.12);
+  background: rgba(0, 0, 0, 0.22);
+  padding: 18px 20px;
+  position: relative;
+  z-index: 2;
+}
+
+.fe-bottomInner {
+  max-width: 1280px;
+  margin: 0 auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 16px;
+  font-size: 13.5px;
+}
+
+.fe-copy {
+  color: rgba(255, 255, 255, 0.72);
+}
+
+/* Responsive */
+@media (max-width: 1024px) {
+  .fe-inner {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+@media (max-width: 640px) {
+  .fe-feature-wrap {
+    grid-template-columns: 1fr;
+  }
+  .fe-inner {
+    grid-template-columns: 1fr;
+    gap: 40px;
+  }
+  .fe-contactCard {
+    margin: 20px 0;
+  }
+  .fe-bottomInner {
+    flex-direction: column;
+    text-align: center;
+  }
+}
+
+/* ================= FLOATING ACTION BUTTONS ================= */
+.floating-actions {
+  position: fixed;
+  bottom: 30px;
+  right: 30px;
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+  z-index: 1000;
+}
+
+.floating-btn {
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.75rem;
+  color: white;
+  border: none;
+  cursor: pointer;
+  box-shadow: 0 10px 26px rgba(0, 0, 0, 0.28);
+  transition: transform 0.25s ease, box-shadow 0.25s ease, opacity 0.25s ease;
+  position: relative;
+}
+
+/* WhatsApp always visible */
+.always-visible {
+  opacity: 1 !important;
+  transform: scale(1) !important;
+  pointer-events: auto !important;
+}
+
+/* Back to top hidden by default */
+.back-to-top-btn {
+  opacity: 0;
+  transform: scale(0.85);
+  pointer-events: none;
+}
+
+/* Back to top visible */
+.back-to-top-btn.visible {
+  opacity: 1 !important;
+  transform: scale(1) !important;
+  pointer-events: auto !important;
+}
+
+.floating-btn:hover {
+  transform: translateY(-6px) scale(1.06);
+  box-shadow: 0 16px 36px rgba(0, 0, 0, 0.36);
+}
+
+/* WhatsApp */
+.whatsapp-btn {
+  background: #25d366;
+  border: 2px solid #20b858;
+  text-decoration: none;
+}
+.whatsapp-btn:hover {
+  background: #20b858;
+}
+
+/* Back to Top */
+.back-to-top-btn {
+  background: linear-gradient(135deg, var(--fe-accent2), var(--fe-accent));
+  border: 2px solid rgba(255, 255, 255, 0.24);
+}
+
+/* Top label */
+.bt-label {
+  position: absolute;
+  right: 70px;
+  top: 50%;
+  transform: translateY(-50%);
+  background: rgba(5, 32, 53, 0.8);
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  color: white;
+  padding: 6px 10px;
+  border-radius: 999px;
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.2px;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.2s ease, transform 0.2s ease;
+}
+
+.back-to-top-btn:hover .bt-label {
+  opacity: 1;
+  transform: translateY(-50%) translateX(-4px);
+}
+
+/* small screens */
+@media (max-width: 480px) {
+  .floating-actions {
+    bottom: 20px;
+    right: 20px;
+  }
+
+  .floating-btn {
+    width: 54px;
+    height: 54px;
+    font-size: 1.6rem;
+  }
+
+  .bt-label {
+    display: none;
+  }
+}

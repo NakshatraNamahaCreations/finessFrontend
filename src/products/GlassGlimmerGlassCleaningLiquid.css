@@ -1,0 +1,404 @@
+.gg-page {
+  min-height: 100vh;
+  background: #f6f7fb;
+  padding: 18px 26px 40px;
+  box-sizing: border-box;
+  font-family: system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif;
+  color: #0f172a;
+}
+
+/* Breadcrumb */
+.gg-breadcrumb {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 13px;
+  color: #64748b;
+  margin-bottom: 14px;
+}
+.gg-sep {
+  color: #cbd5e1;
+}
+.gg-crumbActive {
+  color: #0f172a;
+  font-weight: 900;
+}
+
+/* Layout */
+.gg-layout {
+  display: grid;
+  grid-template-columns: 320px 1fr;
+  gap: 28px;
+  align-items: start;
+}
+
+/* Sidebar */
+.gg-sideCard {
+  background: #ffffff;
+  border: 1px solid #e7eaf0;
+  border-radius: 18px;
+  padding: 16px;
+  box-shadow: 0 18px 40px rgba(15, 23, 42, 0.06);
+}
+.gg-sideTitle {
+  font-weight: 900;
+  font-size: 15px;
+}
+.gg-sideDivider {
+  height: 1px;
+  background: #eef2f7;
+  margin: 12px 0 14px;
+}
+
+/* All products pill */
+.gg-allProducts {
+  width: 100%;
+  border-radius: 14px;
+  border: 1px solid #b7f0d6;
+  background: #edfff7;
+  padding: 12px 12px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-weight: 900;
+  cursor: pointer;
+}
+.gg-allProducts.active {
+  outline: 2px solid rgba(16, 185, 129, 0.25);
+}
+.gg-pillCount {
+  min-width: 30px;
+  height: 22px;
+  padding: 0 8px;
+  border-radius: 999px;
+  background: #ffffff;
+  border: 1px solid #dbe6de;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 900;
+  color: #0f172a;
+  font-size: 12px;
+}
+
+.gg-sideSectionLabel {
+  margin-top: 14px;
+  font-size: 12px;
+  font-weight: 900;
+  letter-spacing: 0.08em;
+  color: #64748b;
+}
+
+/* Side item */
+.gg-sideItem {
+  width: 100%;
+  margin-top: 12px;
+  border: 0;
+  background: transparent;
+  padding: 10px 10px;
+  border-radius: 14px;
+  cursor: pointer;
+  display: grid;
+  grid-template-columns: 10px 1fr auto;
+  gap: 10px;
+  align-items: center;
+}
+.gg-sideItem:hover {
+  background: #f7f9fc;
+}
+.gg-sideItem.active {
+  background: #f7f9fc;
+}
+.gg-dot {
+  width: 7px;
+  height: 7px;
+  border-radius: 999px;
+  background: #cbd5e1;
+}
+.gg-sideItemText {
+  text-align: left;
+  font-size: 13px;
+  color: #0f172a;
+  font-weight: 650;
+  line-height: 1.25;
+}
+.gg-countBubble {
+  min-width: 24px;
+  height: 20px;
+  padding: 0 8px;
+  border-radius: 999px;
+  background: #f1f5f9;
+  border: 1px solid #e2e8f0;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 900;
+  font-size: 12px;
+  color: #0f172a;
+}
+
+/* Tip card */
+.gg-tipCard {
+  margin-top: 18px;
+  border-radius: 18px;
+  padding: 18px;
+  color: #e6fffb;
+  background: radial-gradient(
+      1200px 500px at -20% -10%,
+      rgba(56, 189, 248, 0.18),
+      transparent 45%
+    ),
+    linear-gradient(135deg, #0b3a40, #0a2a33);
+  box-shadow: 0 18px 40px rgba(15, 23, 42, 0.14);
+}
+.gg-tipPill {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 6px 12px;
+  border-radius: 999px;
+  font-weight: 900;
+  font-size: 11px;
+  letter-spacing: 0.08em;
+  background: rgba(16, 185, 129, 0.16);
+  border: 1px solid rgba(16, 185, 129, 0.35);
+  color: #b6ffe2;
+}
+.gg-tipTitle {
+  margin-top: 12px;
+  font-size: 18px;
+  font-weight: 900;
+  line-height: 1.25;
+  color: #eafff8;
+}
+.gg-tipSub {
+  margin-top: 10px;
+  font-size: 13px;
+  color: rgba(230, 255, 251, 0.8);
+}
+
+/* Content */
+.gg-content {
+  padding-top: 2px;
+}
+.gg-topRow {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 22px;
+  margin-bottom: 18px;
+}
+.gg-title {
+  margin: 0;
+  font-size: 34px;
+  font-weight: 900;
+  letter-spacing: -0.02em;
+}
+.gg-subtitle {
+  margin: 6px 0 0;
+  color: #64748b;
+  font-size: 14px;
+  font-weight: 650;
+}
+
+.gg-sortWrap {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 10px;
+}
+.gg-sortLine {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.gg-sortLabel {
+  font-size: 13px;
+  color: #64748b;
+  font-weight: 900;
+}
+.gg-sortSelect {
+  height: 40px;
+  padding: 0 14px;
+  border-radius: 12px;
+  border: 1px solid #e2e8f0;
+  background: #ffffff;
+  font-weight: 850;
+  font-size: 13px;
+  outline: none;
+  cursor: pointer;
+}
+.gg-showingPill {
+  height: 34px;
+  padding: 0 14px;
+  border-radius: 999px;
+  border: 1px solid #e2e8f0;
+  background: #ffffff;
+  font-size: 13px;
+  color: #0f172a;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 10px 25px rgba(15, 23, 42, 0.06);
+}
+
+/* Single card */
+.gg-singleWrap {
+  display: flex;
+  align-items: flex-start;
+}
+.gg-card {
+  width: 320px;
+  background: #ffffff;
+  border: 1px solid #e7eaf0;
+  border-radius: 18px;
+  overflow: hidden;
+  box-shadow: 0 18px 40px rgba(15, 23, 42, 0.06);
+}
+.gg-cardTop {
+  position: relative;
+  padding: 14px 14px 0;
+}
+.gg-badge {
+  position: absolute;
+  top: 12px;
+  left: 12px;
+  padding: 6px 12px;
+  border-radius: 999px;
+  font-size: 12px;
+  font-weight: 900;
+  letter-spacing: 0.01em;
+  background: #0f172a;
+  color: #ffffff;
+}
+.gg-imgArea {
+  height: 220px;
+  border-radius: 16px;
+  background: radial-gradient(900px 250px at 50% 35%, #f2f5f9, #ffffff);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+}
+.gg-img {
+  width: 160px;
+  height: 210px;
+  object-fit: contain;
+  display: block;
+}
+.gg-cardBody {
+  padding: 14px 14px 16px;
+}
+.gg-productTitle {
+  font-size: 14px;
+  font-weight: 900;
+  color: #0f172a;
+  line-height: 1.25;
+  min-height: 40px;
+}
+
+/* ✅ match your screenshot: Rs.350 + strike Rs.450 */
+.gg-prices {
+  margin-top: 8px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.gg-price {
+  font-size: 14px;
+  font-weight: 900;
+  color: #0b5563;
+}
+.gg-compare {
+  font-size: 13px;
+  color: #64748b;
+  text-decoration: line-through;
+  font-weight: 750;
+}
+
+.gg-packSelect {
+  margin-top: 12px;
+  width: 100%;
+  height: 40px;
+  border-radius: 12px;
+  border: 1px solid #e2e8f0;
+  background: #ffffff;
+  padding: 0 12px;
+  font-weight: 800;
+  outline: none;
+}
+
+.gg-actions {
+  margin-top: 12px;
+  display: grid;
+  grid-template-columns: 110px 1fr;
+  gap: 12px;
+  align-items: center;
+}
+.gg-stepper {
+  height: 40px;
+  border-radius: 12px;
+  border: 1px solid #e2e8f0;
+  background: #ffffff;
+  display: grid;
+  grid-template-columns: 36px 1fr 36px;
+  overflow: hidden;
+}
+.gg-stepBtn {
+  border: 0;
+  background: #f8fafc;
+  cursor: pointer;
+  font-size: 18px;
+  font-weight: 900;
+  color: #0f172a;
+}
+.gg-stepBtn:hover {
+  background: #f1f5f9;
+}
+.gg-stepValue {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 900;
+  color: #0f172a;
+  font-size: 14px;
+}
+.gg-addBtn {
+  height: 40px;
+  border: 1px solid #0b5563;
+  background: #0b5563;
+  color: #ffffff;
+  border-radius: 12px;
+  cursor: pointer;
+  font-weight: 900;
+  font-size: 13px;
+}
+.gg-addBtn:hover {
+  filter: brightness(0.96);
+}
+
+/* Responsive */
+@media (max-width: 1080px) {
+  .gg-layout {
+    grid-template-columns: 1fr;
+  }
+  .gg-sortWrap {
+    align-items: flex-start;
+  }
+  .gg-card {
+    width: 100%;
+    max-width: 360px;
+  }
+}
+@media (max-width: 640px) {
+  .gg-page {
+    padding: 16px 14px 30px;
+  }
+  .gg-topRow {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+  .gg-title {
+    font-size: 26px;
+  }
+}
